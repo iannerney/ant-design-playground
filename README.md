@@ -20,10 +20,10 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 Each Ant Design major version is its own site, built from its own branch (the same model as [ant.design](https://ant.design/) and [5x.ant.design](https://5x.ant.design/)):
 
-| Branch | Ant Design | Site                                              |
-| ------ | ---------- | ------------------------------------------------- |
-| `main` | v6         | https://ant-design-theme-playground.vercel.app    |
-| `5.x`  | v5         | https://ant-design-theme-playground-5x.vercel.app |
+| Branch | Ant Design | Site                                     |
+| ------ | ---------- | ---------------------------------------- |
+| `main` | v6         | https://antd-playground.iannerney.com    |
+| `5.x`  | v5         | https://v5.antd-playground.iannerney.com |
 
 The version switcher in the header sends you to the same page on the other site. Site URLs default to the ones above and can be overridden per deployment with `NEXT_PUBLIC_V6_URL` and `NEXT_PUBLIC_V5_URL`; see `src/config/versions.ts`.
 
