@@ -12,11 +12,11 @@ export const VERSION_SITES: { version: AntdMajorVersion; label: string; url: str
     {
         version: "6",
         label: "6.x",
-        url: trimSlash(process.env.NEXT_PUBLIC_V6_URL ?? "https://ant-design-theme-playground.vercel.app"),
+        url: trimSlash(process.env.NEXT_PUBLIC_V6_URL ?? "https://antd-playground.iannerney.com"),
     },
     {
         version: "5",
         label: "5.x",
-        url: trimSlash(process.env.NEXT_PUBLIC_V5_URL ?? "https://ant-design-theme-playground-5x.vercel.app"),
+        url: trimSlash(process.env.NEXT_PUBLIC_V5_URL ?? "https://v5.antd-playground.iannerney.com"),
     },
 ];
