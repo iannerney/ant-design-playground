@@ -1,4 +1,3 @@
-"use client";
 import {
     Inter,
     Lato,
@@ -12,10 +11,9 @@ import {
     Source_Code_Pro,
     Ubuntu,
 } from "next/font/google";
+import "antd/dist/reset.css";
 import "./globals.css";
-import { AntdRegistry } from "@ant-design/nextjs-registry";
-import { ConfigProvider } from "antd";
-import useAntDesignTheme from "@/hooks/useAntDesignTheme";
+import AntdProviders from "@/components/Providers/AntdProviders";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const lato = Lato({ subsets: ["latin"], variable: "--font-lato", weight: "400" });
@@ -34,15 +32,12 @@ export default function RootLayout({
 }: Readonly<{
     children: React.ReactNode;
 }>) {
-    const { parentTheme } = useAntDesignTheme();
     return (
         <html lang="en">
             <body
                 className={`${inter.variable} ${lato.variable} ${montserrat.variable} ${openSans.variable} ${playfair.variable} ${poppins.variable} ${raleway.variable} ${roboto.variable} ${sourceCodePro.variable} ${sourceSansPro.variable} ${ubuntu.variable}`}
             >
-                <ConfigProvider theme={parentTheme}>
-                    <AntdRegistry>{children}</AntdRegistry>
-                </ConfigProvider>
+                <AntdProviders>{children}</AntdProviders>
             </body>
         </html>
     );

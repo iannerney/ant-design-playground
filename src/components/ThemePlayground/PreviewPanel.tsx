@@ -86,11 +86,7 @@ const PreviewPanel: React.FC<PreviewPanelProps> = ({ customizableTheme }) => {
                 </Header>
                 <Content>
                     <section id="breadcrumbs">
-                        <Breadcrumb>
-                            <Breadcrumb.Item>Home</Breadcrumb.Item>
-                            <Breadcrumb.Item>List</Breadcrumb.Item>
-                            <Breadcrumb.Item>App</Breadcrumb.Item>
-                        </Breadcrumb>
+                        <Breadcrumb items={[{ title: "Home" }, { title: "List" }, { title: "App" }]} />
                     </section>
                     <section id="hero">
                         <Row>
@@ -118,7 +114,7 @@ const PreviewPanel: React.FC<PreviewPanelProps> = ({ customizableTheme }) => {
                         <Title level={2}>Statistics</Title>
                         <Row gutter={16}>
                             <Col xs={24} lg={12}>
-                                <Card style={{ margin: "12px 0" }} bordered={false}>
+                                <Card style={{ margin: "12px 0" }} variant="borderless">
                                     <Statistic
                                         title={
                                             <>
@@ -146,7 +142,7 @@ const PreviewPanel: React.FC<PreviewPanelProps> = ({ customizableTheme }) => {
                                 </Card>
                             </Col>
                             <Col xs={24} lg={12}>
-                                <Card style={{ margin: "12px 0" }} bordered={false}>
+                                <Card style={{ margin: "12px 0" }} variant="borderless">
                                     <Statistic
                                         title={
                                             <>

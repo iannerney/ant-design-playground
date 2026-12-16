@@ -1,6 +1,7 @@
 "use client";
 import { Flex, Layout, theme } from "antd";
 import { GithubOutlined } from "@ant-design/icons";
+import VersionSwitcher from "./VersionSwitcher";
 
 const { Header, Footer, Sider, Content } = Layout;
 const { useToken } = theme;
@@ -15,13 +16,19 @@ const AntDesignLayout: React.FC<AntDesignLayoutProps> = ({ children }) => {
         <Layout>
             <Header style={{ background: token.colorPrimary, color: token.colorBgBase }}>
                 <Flex gap="small" justify="space-between" align="center" style={{ fontSize: "18px" }}>
-                    <h1>Ant Design Playground</h1>
-                    <a
-                        href="https://github.com/iannerney/ant-design-theme-playground"
-                        style={{ color: token.colorBgBase }}
-                    >
-                        <GithubOutlined />
-                    </a>
+                    <h1 style={{ margin: 0, fontSize: "inherit", fontWeight: token.fontWeightStrong, color: "inherit" }}>
+                        Ant Design Playground
+                    </h1>
+                    <Flex gap="middle" align="center">
+                        <VersionSwitcher />
+                        <a
+                            href="https://github.com/iannerney/ant-design-theme-playground"
+                            aria-label="GitHub repository"
+                            style={{ color: token.colorBgBase, display: "flex" }}
+                        >
+                            <GithubOutlined />
+                        </a>
+                    </Flex>
                 </Flex>
             </Header>
             <Content style={{ background: token.colorBgBase }}>{children}</Content>

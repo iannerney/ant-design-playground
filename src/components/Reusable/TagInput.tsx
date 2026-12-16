@@ -227,7 +227,7 @@ const TagInput = forwardRef<TagInputRef, TagInputProps>(
                         onBlur={handleInputBlur}
                         placeholder={tags.length === 0 ? placeholder : ""}
                         disabled={disabled}
-                        bordered={false}
+                        variant="borderless"
                         data-testid="tag-input-field"
                         style={{
                             border: "none",
