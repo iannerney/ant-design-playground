@@ -45,6 +45,7 @@ const SeedTokensForm: React.FC<SeedTokensFormProps> = ({ customizableTheme, setC
         motionEaseOutQuint: undefined,
         motionEaseOut: undefined,
         wireframe: undefined,
+        focusOutline: undefined, // New in v6
         motion: undefined,
         blue: undefined,
         purple: undefined,

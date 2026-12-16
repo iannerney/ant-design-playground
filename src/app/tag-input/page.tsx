@@ -37,10 +37,10 @@ export default function TagInputPage() {
 
                 <Divider />
 
-                <Space direction="vertical" size="large" style={{ width: "100%" }}>
+                <Space orientation="vertical" size="large" style={{ width: "100%" }}>
                     {/* Basic Usage */}
                     <Card title="Basic Usage" size="small">
-                        <Space direction="vertical" style={{ width: "100%" }}>
+                        <Space orientation="vertical" style={{ width: "100%" }}>
                             <Text>
                                 Type text and press <Text code>Enter</Text>, <Text code>comma</Text>, or{" "}
                                 <Text code>space</Text> to add tags.
@@ -57,7 +57,7 @@ export default function TagInputPage() {
 
                     {/* Limited Tags */}
                     <Card title="Limited Tags (Max 3)" size="small">
-                        <Space direction="vertical" style={{ width: "100%" }}>
+                        <Space orientation="vertical" style={{ width: "100%" }}>
                             <Text>This example limits the maximum number of tags to 3.</Text>
                             <TagInput
                                 value={limitedValue}
@@ -76,7 +76,7 @@ export default function TagInputPage() {
                     <Row gutter={16}>
                         <Col span={12}>
                             <Card title="Allow Duplicates" size="small">
-                                <Space direction="vertical" style={{ width: "100%" }}>
+                                <Space orientation="vertical" style={{ width: "100%" }}>
                                     <Space>
                                         <Text>Allow duplicates:</Text>
                                         <Switch checked={allowDuplicates} onChange={setAllowDuplicates} size="small" />
@@ -93,7 +93,7 @@ export default function TagInputPage() {
                         </Col>
                         <Col span={12}>
                             <Card title="Custom Separator (|)" size="small">
-                                <Space direction="vertical" style={{ width: "100%" }}>
+                                <Space orientation="vertical" style={{ width: "100%" }}>
                                     <Text>Uses pipe (|) as separator instead of comma/space.</Text>
                                     <TagInput
                                         value={customSeparatorValue}
@@ -109,7 +109,7 @@ export default function TagInputPage() {
 
                     {/* Imperative API */}
                     <Card title="Imperative API (useRef)" size="small">
-                        <Space direction="vertical" style={{ width: "100%" }}>
+                        <Space orientation="vertical" style={{ width: "100%" }}>
                             <Text>Control the component programmatically using refs.</Text>
                             <TagInput
                                 ref={tagInputRef}
@@ -129,7 +129,7 @@ export default function TagInputPage() {
 
                     {/* Disabled State */}
                     <Card title="Disabled State" size="small">
-                        <Space direction="vertical" style={{ width: "100%" }}>
+                        <Space orientation="vertical" style={{ width: "100%" }}>
                             <Text>Read-only mode with existing tags.</Text>
                             <TagInput value={disabledValue} disabled style={{ width: "100%" }} />
                         </Space>

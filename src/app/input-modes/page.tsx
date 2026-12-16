@@ -52,7 +52,7 @@ export default function InputModesPage() {
 
                 {/* Controls Section */}
                 <Card title="Controls" style={{ marginBottom: "24px" }}>
-                    <Space direction="vertical" size="large" style={{ width: "100%" }}>
+                    <Space orientation="vertical" size="large" style={{ width: "100%" }}>
                         {/* Toggle 1: Input vs InputNumber */}
                         <div>
                             <Text strong>Component Type: </Text>
@@ -102,7 +102,7 @@ export default function InputModesPage() {
 
                 {/* Preview Section */}
                 <Card title="Component Preview" style={{ marginBottom: "24px" }}>
-                    <Space direction="vertical" size="large" style={{ width: "100%" }}>
+                    <Space orientation="vertical" size="large" style={{ width: "100%" }}>
                         <div>
                             <Text strong>Current Configuration:</Text>
                             <ul style={{ marginTop: "8px", marginBottom: "16px" }}>
@@ -172,7 +172,7 @@ export default function InputModesPage() {
 
                 {/* Information Section */}
                 <Card title="Information" type="inner">
-                    <Space direction="vertical" size="middle">
+                    <Space orientation="vertical" size="middle">
                         <div>
                             <Text strong>About HTML Type Attribute:</Text>
                             <Text>

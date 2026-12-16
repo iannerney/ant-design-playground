@@ -135,7 +135,7 @@ const PreviewPanel: React.FC<PreviewPanelProps> = ({ customizableTheme }) => {
                                         value={11.28}
                                         precision={2}
                                         // Color is set here using the `green` token
-                                        valueStyle={{ color: customizableTheme.token.green }}
+                                        styles={{ content: { color: customizableTheme.token.green } }}
                                         prefix={<ArrowUpOutlined />}
                                         suffix="%"
                                     />
@@ -162,7 +162,7 @@ const PreviewPanel: React.FC<PreviewPanelProps> = ({ customizableTheme }) => {
                                         }
                                         value={9.3}
                                         precision={2}
-                                        valueStyle={{ color: customizableTheme.token.red }}
+                                        styles={{ content: { color: customizableTheme.token.red } }}
                                         prefix={<ArrowDownOutlined />}
                                         suffix="%"
                                     />
@@ -174,13 +174,13 @@ const PreviewPanel: React.FC<PreviewPanelProps> = ({ customizableTheme }) => {
                         <Title level={2}>Alerts</Title>
                         <Row>
                             <Col span={24}>
-                                <Alert message="Success Tips" type="success" showIcon />
+                                <Alert title="Success Tips" type="success" showIcon />
                                 <br />
-                                <Alert message="Informational Notes" type="info" showIcon />
+                                <Alert title="Informational Notes" type="info" showIcon />
                                 <br />
-                                <Alert message="Warning" type="warning" showIcon />
+                                <Alert title="Warning" type="warning" showIcon />
                                 <br />
-                                <Alert message="Error" type="error" showIcon />
+                                <Alert title="Error" type="error" showIcon />
                             </Col>
                         </Row>
                     </section>

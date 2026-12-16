@@ -3,7 +3,7 @@
 // Change CURRENT_VERSION only when cutting a new version branch.
 export type AntdMajorVersion = "6" | "5";
 
-export const CURRENT_VERSION: AntdMajorVersion = "5";
+export const CURRENT_VERSION: AntdMajorVersion = "6";
 
 const trimSlash = (url: string) => url.replace(/\/+$/, "");
 

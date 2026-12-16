@@ -17,7 +17,7 @@ const InfoModal: React.FC<InfoModalProps> = ({ title, content }) => {
         setIsModalOpen(true);
     };
 
-    const handleClose = (event: React.MouseEvent<HTMLElement, MouseEvent>) => {
+    const handleClose = (event: React.SyntheticEvent) => {
         event.stopPropagation();
         setIsModalOpen(false);
     };

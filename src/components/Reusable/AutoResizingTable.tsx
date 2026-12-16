@@ -44,7 +44,7 @@ const AutoResizingTable = <T extends Record<string, any> = any>({ ...rest }: Aut
                     width: "100%",
                 }}
             >
-                <Spin size="large" tip="Loading table..." />
+                <Spin size="large" description="Loading table..." />
             </div>
         );
     }
