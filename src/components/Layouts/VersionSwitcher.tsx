@@ -13,6 +13,8 @@ const VersionSwitcher: React.FC = () => {
     const handleChange = (version: AntdMajorVersion) => {
         if (version === CURRENT_VERSION) return;
         const site = VERSION_SITES.find((s) => s.version === version);
+        // Full navigation to a different deployment, not an internal Next.js route.
+        // eslint-disable-next-line @next/next/no-location-assign-relative-destination
         if (site) window.location.href = `${site.url}${pathname ?? "/"}`;
     };
 
